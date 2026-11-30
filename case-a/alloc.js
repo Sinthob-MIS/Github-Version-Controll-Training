@@ -1,4 +1,4 @@
 alloc: {
-  by: 'project', unit: 'days', search: '',
+  by: 'project', unit: 'percent', search: '',
   selected: null, pending: new Map(),
 },
