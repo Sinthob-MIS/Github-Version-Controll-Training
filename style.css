@@ -1,8 +1,8 @@
 .header {
-  color: navy;
+  color: teal;
   margin: 16px;
 }
 
 .breadcrumb {
-  padding: 0;
+  padding: 10px;
 }
